@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F1F8E9; /* Verde extra claro */
+    color: #1B5E20; /* Verde oscuro */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Empuja los elementos a los extremos */
+    padding: 15px 25px;
+    background-color: #E8F5E9; /* Verde muy claro */
+    border-bottom: 2px solid #388E3C; /* Verde medio */
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+header img {
+    width: 120px;
+    height: auto;
+    margin-right: 20px;
+}
+
+.header-text h1 {
+    margin: 0;
+    color: #1B5E20; /* Verde oscuro */
+    font-size: 1.8em;
+}
+
+.header-text .attribution {
+    margin: 5px 0 0;
+    font-style: italic;
+    font-size: 1em;
+    color: #388E3C; /* Verde medio */
+}
+
+/* Oculta el input de archivo real */
+input[type="file"] {
+    display: none;
+}
+
+/* Estilo para el botón personalizado */
+.upload-btn {
+    background-color: #4CAF50; /* Verde principal */
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.upload-btn:hover {
+    background-color: #388E3C; /* Verde más oscuro al pasar el mouse */
+}
+
+#mynetwork {
+    width: 100%;
+    height: calc(100vh - 120px); /* Ajusta la altura para dar espacio al header */
+    background-color: #fff;
+}
